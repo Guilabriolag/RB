@@ -9,7 +9,7 @@ const MENU = [
     id: "burguers", nome: "Hambúrgueres",
     grupos: [
       { nome: "Premium", itens: [
-        { n: "Castelo Burguer", d: "Pão brioche, 3 hambúrgueres de 100g, molho da casa, queijo fatiado, cebola caramelizada, bacon e cheddar.", p: 50 },
+        { n: "Castelo Burguer", d: "Pão brioche, 5 hambúrgueres de 100g, molho da casa, queijo fatiado, cebola caramelizada, bacon e cheddar.", p: 50 },
         { n: "Pira Bom Burguer", d: "Pão brioche, hambúrguer de 160g, queijo, bacon crocante, molho da casa e catupiry empanado.", p: 44 },
         { n: "Sugestão do Rei", d: "Pão brioche, 02 hambúrgueres de 160g, queijo, bacon, molho da casa e picles.", p: 42 },
       ]},
