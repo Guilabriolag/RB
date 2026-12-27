@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101014">
+<title>Rei Burguer | Peça pelo WhatsApp</title>
+<style>
+:root{--bg:#101014;--panel:#1b1b22;--panel2:#24242d;--gold:#f4bd27;--red:#d72c36;--text:#f7f5f0;--muted:#b8b5bd;--line:#393943;--green:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#342019 0,transparent 32rem),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{padding:26px 18px 20px;text-align:center;background:linear-gradient(145deg,#17171d,#252027 65%,#15151a);border-bottom:1px solid #493b24}
+.brand{font-size:clamp(2rem,9vw,3.2rem);font-weight:1000;letter-spacing:-2px;line-height:1;color:var(--gold);text-shadow:2px 3px 0 #8e1d25}.brand span{color:#fff}
+header p{margin:9px 0 0;color:#e3d9ce;font-weight:600;letter-spacing:.08em;font-size:.8rem}
+.contact{margin:16px auto 0;display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;border:1px solid #675126;border-radius:999px;padding:8px 13px;font-size:.88rem}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow:auto;padding:11px 14px;background:#111116ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav a{white-space:nowrap;color:#f6d36c;text-decoration:none;background:#26232a;border:1px solid #51432a;border-radius:999px;padding:8px 13px;font-size:.84rem;font-weight:750}
+main{max-width:760px;margin:auto;padding:18px 14px 140px}
+.notice{padding:13px 14px;border:1px solid #6b4e1d;background:#2a2418;border-radius:14px;color:#ffe4a0;font-size:.9rem;margin-bottom:22px}
+.section{margin:25px 0 30px;scroll-margin-top:70px}.section-head{display:flex;align-items:center;gap:10px;margin-bottom:13px}.section-head h2{margin:0;font-size:1.35rem;letter-spacing:-.4px}.section-head:after{content:"";height:2px;flex:1;background:linear-gradient(90deg,var(--red),transparent)}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+.item{display:flex;align-items:center;gap:12px;padding:13px;background:linear-gradient(135deg,var(--panel),#202027);border:1px solid var(--line);border-radius:16px;min-width:0}
+.food-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:13px;background:#30271d;font-size:1.8rem}
+.info{min-width:0;flex:1}.info h3{margin:0 0 4px;font-size:1rem}.info p{margin:0;color:var(--muted);font-size:.78rem;line-height:1.35}
+.price{display:block;color:var(--gold);font-weight:900;margin-top:5px;font-variant-numeric:tabular-nums}
+.add{border:0;border-radius:12px;background:var(--gold);color:#211a0b;font-weight:950;font-size:1.25rem;width:42px;height:42px;flex:0 0 42px}
+.size-label{font-size:.75rem;color:var(--muted);font-weight:800;margin:13px 2px 8px;text-transform:uppercase;letter-spacing:.08em}
+.cart-panel{background:var(--panel);border:1px solid #51432a;border-radius:18px;padding:15px;margin-top:24px}
+.cart-panel h2{margin:0 0 12px;font-size:1.2rem}.empty{color:var(--muted);font-size:.9rem;padding:8px 0}
+.cart-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+.cart-name{font-weight:750;font-size:.9rem}.cart-sub{color:var(--muted);font-size:.78rem;margin-top:3px}
+.qty{display:flex;align-items:center;gap:9px}.qty button{width:30px;height:30px;border:1px solid #665329;background:#302a1d;color:var(--gold);border-radius:9px;font-weight:900;font-size:1rem}
+.total{display:flex;justify-content:space-between;font-size:1.15rem;font-weight:950;padding:15px 0 5px}.total strong{color:var(--gold)}
+form{display:grid;gap:10px;margin-top:15px}label{font-size:.82rem;color:#e9e4dc;font-weight:750}input,textarea,select{width:100%;margin-top:5px;padding:12px;border:1px solid #454550;border-radius:11px;background:#111117;color:#fff;font:inherit;font-size:.92rem}textarea{min-height:72px;resize:vertical}
+.checkout{position:fixed;z-index:10;bottom:0;left:0;right:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#111116ed;backdrop-filter:blur(12px);border-top:1px solid #51432a}
+.checkout-inner{max-width:760px;margin:auto;display:flex;align-items:center;gap:12px}.checkout-total{flex:1}.checkout-total small{display:block;color:var(--muted);font-size:.72rem}.checkout-total strong{font-size:1.15rem;color:var(--gold)}
+.send{border:0;border-radius:13px;background:var(--green);color:#052b12;padding:14px 17px;font-weight:950;font-size:.9rem;box-shadow:0 4px 18px #25d36633}
+footer{text-align:center;color:#85818a;font-size:.75rem;padding:12px 0 25px}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}.item{align-items:flex-start}.food-icon{width:44px;height:44px;flex-basis:44px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">REI <span>BURGUER</span></div>
+  <p>O SABOR QUE REINA</p>
+  <a class="contact" href="https://wa.me/5511914223151" target="_blank" rel="noopener">◉ WhatsApp · (11) 91422-3151</a>
+</header>
+<nav aria-label="Categorias">
+  <a href="#hamburgueres">🍔 Hambúrgueres</a><a href="#fritas">🍟 Fritas reais</a><a href="#bebidas">🥤 Bebidas</a><a href="#pedido">🛒 Meu pedido</a>
+</nav>
+<main>
+  <div class="notice">👑 Monte seu pedido, confira o resumo e envie diretamente para o WhatsApp do Rei Burguer.</div>
+
+  <section class="section" id="hamburgueres">
+    <div class="section-head"><h2>🍔 Hambúrgueres</h2></div>
+    <div class="grid" id="burgers"></div>
+  </section>
+
+  <section class="section" id="fritas">
+    <div class="section-head"><h2>🍟 Fritas Reais</h2></div>
+    <div class="size-label">Tradicional</div><div class="grid" id="fries-trad"></div>
+    <div class="size-label">Cheddar e bacon</div><div class="grid" id="fries-cheddar"></div>
+  </section>
+
+  <section class="section" id="bebidas">
+    <div class="section-head"><h2>🥤 Bebidas</h2></div>
+    <div class="grid" id="drinks"></div>
+  </section>
+
+  <section class="cart-panel section" id="pedido">
+    <h2>🛒 Seu pedido</h2>
+    <div id="cart"><div class="empty">Seu carrinho está vazio. Adicione algum item do cardápio.</div></div>
+    <div class="total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+    <form id="details">
+      <label>Seu nome<input id="customer" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+      <label>Entrega ou retirada
+        <select id="method"><option value="Retirada no local">Retirada no local</option><option value="Entrega">Entrega</option></select>
+      </label>
+      <label>Endereço (se for entrega)<input id="address" autocomplete="street-address" placeholder="Rua, número, bairro e complemento"></label>
+      <label>Forma de pagamento
+        <select id="payment"><option value="A combinar">A combinar</option><option>Pix</option><option>Dinheiro</option><option>Cartão de crédito</option><option>Cartão de débito</option></select>
+      </label>
+      <label>Observações<textarea id="notes" placeholder="Ex.: ponto da carne, retirar algum ingrediente, troco para..."></textarea></label>
+    </form>
+  </section>
+  <footer>Rei Burguer · Pedido online pelo WhatsApp</footer>
+</main>
+<div class="checkout">
+  <div class="checkout-inner">
+    <div class="checkout-total"><small id="count">0 itens no carrinho</small><strong id="bar-total">R$ 0,00</strong></div>
+    <button class="send" onclick="sendOrder()">Enviar pedido ↗</button>
+  </div>
+</div>
+<script>
+const catalog = [
+ {id:"brasero",name:"Brasero",price:45,icon:"🍔",group:"burgers"},
+ {id:"triplo",name:"Triplo Rei",price:44,icon:"👑",group:"burgers"},
+ {id:"duplo",name:"Duplo Rei",price:35,icon:"👑",group:"burgers"},
+ {id:"costela",name:"Costela",price:34,icon:"🍔",group:"burgers"},
+ {id:"cheddar",name:"Cheddar",price:32,icon:"🍔",group:"burgers"},
+ {id:"smash",name:"Smash",price:25,icon:"🍔",group:"burgers"},
+ {id:"classico",name:"Clássico",price:16,icon:"🍔",group:"burgers"},
+ {id:"trad350",name:"Fritas tradicional · Média 350g",price:20,icon:"🍟",group:"fries-trad"},
+ {id:"trad500",name:"Fritas tradicional · Grande 500g",price:27,icon:"🍟",group:"fries-trad"},
+ {id:"chedbac350",name:"Fritas cheddar e bacon · Média 350g",price:29,icon:"🍟",group:"fries-cheddar"},
+ {id:"chedbac500",name:"Fritas cheddar e bacon · Grande 500g",price:36,icon:"🍟",group:"fries-cheddar"},
+ {id:"coca",name:"Coca-Cola lata",price:7,icon:"🥤",group:"drinks"},
+ {id:"cocazero",name:"Coca-Cola Zero lata",price:7,icon:"🥤",group:"drinks"},
+ {id:"refri",name:"Demais refrigerantes lata",price:6,icon:"🥤",group:"drinks"},
+ {id:"suco",name:"Suco lata",price:8,icon:"🧃",group:"drinks"},
+ {id:"agua",name:"Água",price:4,icon:"💧",group:"drinks"}
+];
+const cart = {};
+const money = n => n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+function renderItems(){
+ ["burgers","fries-trad","fries-cheddar","drinks"].forEach(group=>{
+  document.getElementById(group).innerHTML=catalog.filter(x=>x.group===group).map(x=>`
+   <article class="item"><div class="food-icon">${x.icon}</div><div class="info"><h3>${x.name}</h3><span class="price">${money(x.price)}</span></div><button class="add" aria-label="Adicionar ${x.name}" onclick="change('${x.id}',1)">+</button></article>`).join("");
+ });
+}
+function change(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];renderCart()}
+function renderCart(){
+ const entries=catalog.filter(x=>cart[x.id]);const qty=entries.reduce((s,x)=>s+cart[x.id],0);const total=entries.reduce((s,x)=>s+x.price*cart[x.id],0);
+ document.getElementById("cart").innerHTML=entries.length?entries.map(x=>`
+  <div class="cart-row"><div><div class="cart-name">${x.name}</div><div class="cart-sub">${cart[x.id]} × ${money(x.price)} = ${money(cart[x.id]*x.price)}</div></div><div class="qty"><button onclick="change('${x.id}',-1)" aria-label="Diminuir">−</button><b>${cart[x.id]}</b><button onclick="change('${x.id}',1)" aria-label="Aumentar">+</button></div></div>`).join(""):'<div class="empty">Seu carrinho está vazio. Adicione algum item do cardápio.</div>';
+ document.getElementById("total").textContent=money(total);document.getElementById("bar-total").textContent=money(total);
+ document.getElementById("count").textContent=qty+(qty===1?" item no carrinho":" itens no carrinho");
+}
+function sendOrder(){
+ const entries=catalog.filter(x=>cart[x.id]);if(!entries.length){alert("Adicione pelo menos um item ao pedido.");return}
+ const name=document.getElementById("customer").value.trim();if(!name){alert("Informe seu nome para continuar.");document.getElementById("customer").focus();return}
+ const method=document.getElementById("method").value;const address=document.getElementById("address").value.trim();
+ if(method==="Entrega"&&!address){alert("Informe o endereço para entrega.");document.getElementById("address").focus();return}
+ const total=entries.reduce((s,x)=>s+x.price*cart[x.id],0);
+ let msg=`👑 *NOVO PEDIDO — REI BURGUER*%0A%0A`;
+ msg+=`*Cliente:* ${name}%0A*Modalidade:* ${method}%0A`;
+ if(method==="Entrega")msg+=`*Endereço:* ${address}%0A`;
+ msg+=`%0A*ITENS DO PEDIDO*%0A`;
+ entries.forEach(x=>{msg+=`• ${cart[x.id]}x ${x.name} — ${money(x.price*cart[x.id])}%0A`});
+ msg+=`%0A*TOTAL: ${money(total)}*%0A*Pagamento:* ${document.getElementById("payment").value}`;
+ const notes=document.getElementById("notes").value.trim();if(notes)msg+=`%0A*Observações:* ${notes}`;
+ msg+=`%0A%0A_Aguardo a confirmação do pedido. Obrigado(a)!_`;
+ window.location.href="https://wa.me/5511914223151?text="+encodeURIComponent(decodeURIComponent(msg));
+}
+renderItems();renderCart();
+</script>
+</body>
+</html>
